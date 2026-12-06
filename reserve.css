@@ -1,85 +1,67 @@
-body{
+/* Bootstrap gere la grille et les champs ; ici on garde l'identite Zitouna */
+body {
     background-color: #F3E5CC;
-    display: flex;
-
-}
-em{
     color: #183B28;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
-h1{
+
+h1 {
     font-size: 56px;
     font-family: 'Instrument Serif', Georgia, serif;
+    font-weight: normal;
 }
-aside{
-    width: 40%;
-    margin-left: 100px;
-  padding-top:30px ;
-  
+
+em {
+    color: #183B28;
 }
-img{
+
+aside img {
     width: 90%;
     border-radius: 10px;
 }
-input{
-    width: 600px;
-    height: 30px;
-    border: none;
-    margin-bottom: 30px;
-    border-radius: 5px;
 
-}
-p{
-     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-
-}
-main{
-    margin: auto;
-    margin-top: 70px;
-}
-td{
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-    
-}
-textarea{
-    width: 600px;
-    height: 200px;
-    border-radius: 5px;
-    border: none;
-}
-#sub{
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-    background-color: #183B28;
-    border-radius: 25px;
-    height: 25px;
-  color: #F3E5CC;
-    padding-right: 30px;
-     padding-left: 30px;
-         width: 600px;
-    height: 50px;
-    margin-top: 50px;
-}
-#sub:hover{
-    
-    background-color: #0f2418;
-  
-}
-a{
-    
-      text-decoration: none;
+/* Bouton retour (meme style que les autres pages) */
+.back-link {
+    display: inline-block;
+    text-decoration: none;
     font-size: large;
     color: #F3E5CC;
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-    padding: 10px;   background-color: #183B28;
-;
+    background-color: #183B28;
+    padding: 10px 30px;
     border-radius: 25px;
-    height: 25px;
-
-    padding-right: 30px;
-    padding-left: 30px;
-     
 }
-a:hover{
-    
+.back-link:hover {
     background-color: #0f2418;
-  
+    color: #F3E5CC;
+}
+
+/* Champs du formulaire */
+.form-label {
+    font-weight: bold;
+}
+.form-control {
+    border: none;
+    border-radius: 5px;
+}
+.form-control:focus {
+    border-color: #49634D;
+    box-shadow: 0 0 0 0.2rem rgba(73, 99, 77, 0.35);
+}
+
+/* Bouton d'envoi : arrondi 25px, vert, survol vert tres fonce */
+.btn-zitouna {
+    background-color: #183B28;
+    color: #F3E5CC;
+    border-radius: 25px;
+    height: 50px;
+    font-family: inherit;
+}
+.btn-zitouna:hover,
+.btn-zitouna:focus {
+    background-color: #0f2418;
+    color: #F3E5CC;
+}
+
+@media (max-width: 576px) {
+    h1 { font-size: 40px; }
 }

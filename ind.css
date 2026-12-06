@@ -1,80 +1,64 @@
-img{
+/* Bootstrap = grille + utilitaires ; ici = identite Zitouna */
+body {
+    background-image: url(SunlitTunisianCourtyardDiningScene.png);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.logo {
     width: 160px;
     height: 120px;
 }
-header{
-    display: flex;
-    width: 100%;
-    height: 125px;
-    text-align: center;
-}
-ul{
-    display: flex;
-    text-align: center;
-    margin: auto;
-}
-li{
 
-    
-    text-decoration: none;
-    list-style-type:none
-}
-a{
-    text-decoration: none;
+/* Liens de navigation (Bootstrap .nav-link recolore) */
+.nav-link {
+    color: #F3E5CC;
     font-size: large;
-    color: #F3E5CC;
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-    padding: 10px;
+    border-radius: 25px;
 }
-a:hover{
+.nav-link:hover,
+.nav-link:focus {
     background-color: #183B28;
-    border-radius: 25px;
     color: #F3E5CC;
 }
-body{
-    background-image: url(SunlitTunisianCourtyardDiningScene.png);
 
+/* Bouton Bootstrap personnalise avec les variables --bs-btn-* */
+.btn-cream {
+    --bs-btn-color: #183B28;
+    --bs-btn-bg: #F3E5CC;
+    --bs-btn-border-color: #F3E5CC;
+    --bs-btn-hover-color: #F3E5CC;
+    --bs-btn-hover-bg: #183B28;
+    --bs-btn-hover-border-color: #183B28;
+    --bs-btn-active-color: #F3E5CC;
+    --bs-btn-active-bg: #0f2418;
+    --bs-btn-active-border-color: #0f2418;
+    --bs-btn-border-radius: 25px;
+    --bs-btn-padding-x: 30px;
+    --bs-btn-font-size: large;
+    font-family: inherit;
 }
-.res{
 
-    background-color: #F3E5CC;
-    border-radius: 25px;
-    height: 25px;
-    color: #183B28;
-    padding-right: 30px;
-     padding-left: 30px;
-}
-header a{
-    margin-top: 30px;
-}
-h1{
-    margin-top: 80px;
+h1 {
+    margin-top: 40px;
     font-size: 72px;
     color: #F3E5CC;
     font-family: 'Instrument Serif', Georgia, serif;
-    
-    
+    font-weight: normal;
 }
-p{
+
+p {
     color: #183B28;
-     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
-em{
-    text-decoration: initial;
+
+em {
     color: #183B28;
     text-decoration: underline;
 }
-main{
-    margin-top: auto;
-    margin-left:320px;
-}
-main p{
-    width: 500px;
-    font-size: large;
-}
-main li{
-margin: 10px;
-}
-main ul{
-    margin-left: -50px;
+
+@media (max-width: 576px) {
+    h1 { font-size: 44px; }
 }

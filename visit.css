@@ -1,80 +1,56 @@
-.mapouter {
-    position: relative;
-    text-align: right;
-    width: 600px;
-    height: 400px;
-    margin-top: 100Px;
+body {
+    background-image: url(SunlitTunisianCourtyardDiningScen.png);
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
 
 h1 {
     font-size: 56px;
     font-family: 'Instrument Serif', Georgia, serif;
-     color: #F3E5CC;
-}
-
-.gmap_canvas {
-    overflow: hidden;
-    background: none !important;
-    width: 600px;
-    height: 400px;
-}
-
-.gmap_iframe {
-    width: 600px !important;
-    height: 400px !important;
-    border-radius: 10px;
-}
-
-body {
-
-    display: flex;
-    background-image: url(SunlitTunisianCourtyardDiningScen.png);
-}
-
-main {
-    margin: auto;
-    width: 50%;
-    padding-left: 100px;
-    padding-top: 120px;
-}
-
-a{
-
-    background-color: #F3E5CC;
-    border-radius: 25px;
-    height: 25px;
-    color: #183B28;
-    padding-right: 30px;
-     padding-left: 30px;
-         font-size: large;
- text-decoration: none;
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-    padding: 10px;
-}
-a:hover{
-    background-color: #183B28;
-    border-radius: 25px;
+    font-weight: normal;
     color: #F3E5CC;
-}
-
-aside {
-    width: 50%;
-    margin-left: 100px;
-    padding-top: 30px;
-
 }
 
 em {
     color: #183B28;
 }
 
-td {
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-    font-size: large;
-    padding-right: 50px;
+.gmap_iframe {
+    border-radius: 10px;
+}
+
+.btn-cream {
+    --bs-btn-color: #183B28;
+    --bs-btn-bg: #F3E5CC;
+    --bs-btn-border-color: #F3E5CC;
+    --bs-btn-hover-color: #F3E5CC;
+    --bs-btn-hover-bg: #183B28;
+    --bs-btn-hover-border-color: #183B28;
+    --bs-btn-active-color: #F3E5CC;
+    --bs-btn-active-bg: #0f2418;
+    --bs-btn-active-border-color: #0f2418;
+    --bs-btn-border-radius: 25px;
+    --bs-btn-padding-x: 30px;
+    --bs-btn-font-size: large;
+    font-family: inherit;
+}
+
+.dinner {
+    font-size: larger;
     color: #183B28;
 }
 
-table {
-    margin-top: 50px;
+/* Tableau Bootstrap recolore avec ses variables */
+.hours {
+    --bs-table-color: #183B28;
+    --bs-table-bg: transparent;
+    font-size: large;
+}
+.hours td {
+    padding-right: 40px;
+}
+
+@media (max-width: 576px) {
+    h1 { font-size: 40px; }
 }

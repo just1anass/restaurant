@@ -27,37 +27,28 @@ header {
     align-items: center;
 }
 
-header a {
-    text-decoration: none;
-    font-size: large;
-    color: #F3E5CC;
-    background-color: #183B28;
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-    padding: 10px 30px;
-    border-radius: 25px;
+
+/* Bouton Bootstrap personnalise (variables --bs-btn-*) */
+.btn-zitouna {
+    --bs-btn-color: #F3E5CC;
+    --bs-btn-bg: #183B28;
+    --bs-btn-border-color: #183B28;
+    --bs-btn-hover-color: #F3E5CC;
+    --bs-btn-hover-bg: #0f2418;
+    --bs-btn-hover-border-color: #0f2418;
+    --bs-btn-active-color: #F3E5CC;
+    --bs-btn-active-bg: #0f2418;
+    --bs-btn-border-radius: 25px;
+    --bs-btn-padding-x: 30px;
+    --bs-btn-padding-y: 14px;
+    --bs-btn-font-weight: bold;
+    font-family: inherit;
 }
 
-header a:hover {
-    background-color: #0f2418;
-}
-
-/* Desktop layout, matching the fixed side-by-side layout in the other pages */
+/* La grille (row / col-lg-*) vient de Bootstrap */
 .menu-page {
-    display: flex;
-    width: 100%;
-    padding: 15px 11% 60px;
-    gap: 12%;
-    align-items: flex-start;
-}
-
-.intro {
-    width: 40%;
-    padding-top: 8px;
-}
-
-.menu-list {
-    width: 48%;
-    padding-top: 0;
+    padding-top: 15px;
+    padding-bottom: 60px;
 }
 
 h1 {
@@ -80,26 +71,6 @@ em {
     line-height: 1.6;
 }
 
-.reserve-button {
-    display: inline-flex;
-    align-items: center;
-    gap: 15px;
-    padding: 16px 25px;
-    border-radius: 25px;
-    background-color: #183B28;
-    color: #F3E5CC;
-    text-decoration: none;
-    font-size: 15px;
-    font-weight: bold;
-}
-
-.reserve-button:hover {
-    background-color: #0f2418;
-}
-
-.reserve-button span {
-    font-size: 20px;
-}
 
 .food-photo {
     width: 100%;
